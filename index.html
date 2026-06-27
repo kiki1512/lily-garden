@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lily Garden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background container with vignette and stars -->
+    <div class="background">
+        <div class="vignette"></div>
+        <div class="stars-container" id="starsContainer"></div>
+    </div>
+
+    <!-- Intro Screen -->
+    <div class="intro-screen" id="introScreen">
+        <div class="intro-content">
+            <h1 class="intro-title">This is something I made for you.</h1>
+            <p class="intro-subtitle">Click anywhere to begin.</p>
+        </div>
+    </div>
+
+    <!-- Main Garden Container -->
+    <div class="garden-container" id="gardenContainer">
+        <svg class="garden-svg" id="gardenSvg"></svg>
+        <div class="particles-container" id="particlesContainer"></div>
+    </div>
+
+    <!-- Counter -->
+    <div class="counter" id="counter">
+        <span id="counterText">0 / 30</span>
+    </div>
+
+    <!-- Ending Overlay -->
+    <div class="ending-overlay" id="endingOverlay">
+        <div class="ending-content">
+            <p class="ending-text">I wanted to give you flowers...</p>
+            <p class="ending-text">But flowers eventually fade.</p>
+            <p class="ending-text">So I made you a garden instead.</p>
+            <button class="ending-button" id="endingButton">One Last Thing...</button>
+        </div>
+    </div>
+
+    <!-- Letter Card Overlay -->
+    <div class="letter-overlay" id="letterOverlay">
+        <div class="letter-card">
+            <button class="letter-close" id="letterClose">&times;</button>
+            <div class="letter-content">
+                <p class="letter-line">Riva, I don't really know how to say this without it sounding rehearsed (it kind of is, a little).</p>
+                <p class="letter-line">I think you already know how I feel — I love you, quietly and completely, even on the days I don't say it.</p>
+                <p class="letter-line">And I think, somewhere in there, you feel something too, even if you're not ready to say it yet. That's okay. I'm not asking you to.</p>
+                <p class="letter-line">I just wanted you to have something real, something that doesn't disappear after a few days like everything else online does.</p>
+                <p class="letter-line">You're so beautiful, Riva — and not just to look at.</p>
+                <p class="letter-line letter-signature">— Ishaan 🤍</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
